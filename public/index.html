@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Dominó Maestro - Juego de dominó online">
+    <title>Dominó Maestro</title>
+    <link rel="stylesheet" href="assets/css/base.css">
+    <link rel="stylesheet" href="assets/css/layout.css">
+    <link rel="stylesheet" href="assets/css/domino.css">
+</head>
+<body>
+    <div class="app-container">
+        <header class="app-header">
+            <h1 class="app-header__title">Dominó Maestro</h1>
+            <p class="app-header__subtitle">Aprende a jugar como un profesional</p>
+        </header>
+        <nav class="tabs" id="tabs">
+            <button class="tabs__btn tabs__btn--active" data-tab="lessons">Lecciones</button>
+            <button class="tabs__btn" data-tab="glossary">Glosario</button>
+            <button class="tabs__btn" data-tab="practice">Práctica</button>
+        </nav>
+        <main id="app" class="app-content"></main>
+    </div>
+    <script type="module" src="assets/js/app.js"></script>
+</body>
+</html>

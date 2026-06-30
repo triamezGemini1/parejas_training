@@ -1,0 +1,37 @@
+[
+    {
+        "id": 1,
+        "termino": "Tranca",
+        "definicion": "Jugada defensiva que bloquea un lado del juego con un número del que se sospecha el rival no posee fichas, obligándolo a passar o a jugar en el lado contrario."
+    },
+    {
+        "id": 2,
+        "termino": "Falla",
+        "definicion": "Cuando un jugador no tiene ninguna ficha con el número requerido en ninguno de los dos lados abiertos, debe passar su turno. Se dice que 'falló' esa jugada."
+    },
+    {
+        "id": 3,
+        "termino": "Cuadrar",
+        "definicion": "Estrategia que consiste en jugar fichas de manera que ambos lados abiertos de la mesa muestren el mismo número, limitando las opciones del rival y facilitando el cierre del juego."
+    },
+    {
+        "id": 4,
+        "termino": "Pensada",
+        "definicion": "Pausa estratégica antes de jugar una ficha, durante la cual el jugador analiza las fichas ya jugadas, las probabilidades y las intenciones de los demás participantes."
+    },
+    {
+        "id": 5,
+        "termino": "Matar la Salida",
+        "definicion": "Estrategia que consiste en jugar una ficha que deja un número del que se tiene certeza que el rival no dispone, neutralizando su oportunidad de sacar fichas en ese lado."
+    },
+    {
+        "id": 6,
+        "termino": "Pass",
+        "definicion": "Acción de ceder el turno cuando un jugador no tiene ficha válida para jugar en ninguno de los lados abiertos de la mesa."
+    },
+    {
+        "id": 7,
+        "termino": "Mesa",
+        "definicion": "Espacio central del juego donde se colocan las fichas jugadas, formando una cadena conectada por los números coincidentes en cada extremo."
+    }
+]

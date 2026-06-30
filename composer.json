@@ -1,0 +1,13 @@
+{
+    "name": "domino-maestro/api",
+    "description": "Dominó Maestro - Backend API",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    },
+    "require": {
+        "php": ">=8.1"
+    }
+}

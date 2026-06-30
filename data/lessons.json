@@ -1,0 +1,42 @@
+[
+    {
+        "id": 1,
+        "titulo": "La Salida",
+        "categoria": "Estrategia Base",
+        "nivel": "Principiante",
+        "contenido": "La salida es la primera jugada del dominó. Sacar la ficha de doble mayor (preferiblemente el doble seis) te da control inmediato del juego. Si no tienes dobles, sal con la ficha que más repetidos tenga en tu mano para generar oportunidades de respuesta. Controlar la salida define el ritmo de toda la partida.",
+        "duracion_estimada": "5 min"
+    },
+    {
+        "id": 2,
+        "titulo": "La Pensada o Pausa",
+        "categoria": "Estrategia Avanzada",
+        "nivel": "Intermedio",
+        "contenido": "Antes de cada jugada, detente un momento y analiza: ¿Qué fichas han salido? ¿Qué números tiene tu pareja? ¿Cuántas fichas le quedan al rival? La pensada no es dudar, es calcular probabilidades. Un jugador que piensa antes de soltar gana más partidas que uno que juega por instinto.",
+        "duracion_estimada": "7 min"
+    },
+    {
+        "id": 3,
+        "titulo": "El Juego en Parejas",
+        "categoria": "Trabajo en Equipo",
+        "nivel": "Principiante",
+        "contenido": "El dominó en pareja no es solo jugar bien individualmente. Debes leer las intenciones de tu compañero: si te pasa un número, puede estar limpiando su mano para un double o preparando una tranca. Comunicarse con las fichas que juegas es clave. No cruces las manos de tu pareja y siempre apoya sus jugadas estratégicas.",
+        "duracion_estimada": "8 min"
+    },
+    {
+        "id": 4,
+        "titulo": "La Tranca",
+        "categoria": "Defensa",
+        "nivel": "Intermedio",
+        "contenido": "La tranca consiste en bloquear un lado del juego dejando un número del que sospechas que el rival no tiene fichas. Si logras tranca efectiva, el oponente pierde turnos o se ve obligado a passar. Identifica los números agotados en la mesa y úsalos como trancas para controlar el flujo del juego.",
+        "duracion_estimada": "6 min"
+    },
+    {
+        "id": 5,
+        "titulo": "El Concepto de Parejas y Sumas",
+        "categoria": "Matemáticas del Dominó",
+        "nivel": "Intermedio",
+        "contenido": "En dominó competitivo, cada ficha tiene dos valores. Si el lado abierto muestra un 4, y tú tienes el 4-2, estás aportando 6 puntos potenciales a la suma total. Aprender a calcular el valor acumulado de las fichas en la mesa te permite predecir cuándo el juego está favorable o desfavorable para tu equipo.",
+        "duracion_estimada": "10 min"
+    }
+]
